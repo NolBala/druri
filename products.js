@@ -1,23 +1,23 @@
 /* Product catalog. Edit this file to add, remove or change products.
-   - photos: pictures in /images. The first one is shown on the card; all of them in the product view.
+   - photos: picture files next to index.html. The first one is shown on the card; all of them in the product view.
    - design: true  → marks the pictures as 3D design renders, not photos of a finished room
    - price: a number in EUR (e.g. 1490) shows "from €1,490"; leave it out to show "Price on request"
    - name, desc: one text per language (en, sq, de, sv, no) */
 window.CATEGORIES = [
-  { id: "kitchen",  photo: "images/oak-marble-kitchen-1.jpg" },
-  { id: "living",   photo: "images/fireplace-tv-wall-1.jpg" },
-  { id: "dining",   photo: "images/wine-bar-cabinet-1.jpg" },
-  { id: "bedroom",  photo: "images/green-velvet-slat-bed-1.jpg" },
-  { id: "kids",     photo: "images/house-bed-kids-room-1.jpg" },
-  { id: "wardrobe", photo: "images/arched-glass-wardrobe-1.jpg" },
-  { id: "commercial", photo: "images/reception-desk-1.jpg" }
+  { id: "kitchen",  photo: "oak-marble-kitchen-1.jpg" },
+  { id: "living",   photo: "fireplace-tv-wall-1.jpg" },
+  { id: "dining",   photo: "wine-bar-cabinet-1.jpg" },
+  { id: "bedroom",  photo: "green-velvet-slat-bed-1.jpg" },
+  { id: "kids",     photo: "house-bed-kids-room-1.jpg" },
+  { id: "wardrobe", photo: "arched-glass-wardrobe-1.jpg" },
+  { id: "commercial", photo: "reception-desk-1.jpg" }
 ];
 
 window.PRODUCTS = [
   /* ---------- Kitchens ---------- */
   {
     id: "oak-marble-kitchen", code: "DL-101", category: "kitchen",
-    photos: ["images/oak-marble-kitchen-1.jpg", "images/oak-marble-kitchen-5.jpg", "images/oak-marble-kitchen-6.jpg", "images/oak-marble-kitchen-7.jpg", "images/oak-marble-kitchen-8.jpg", "images/oak-marble-kitchen-3.jpg", "images/oak-marble-kitchen-4.jpg"],
+    photos: ["oak-marble-kitchen-1.jpg", "oak-marble-kitchen-5.jpg", "oak-marble-kitchen-6.jpg", "oak-marble-kitchen-7.jpg", "oak-marble-kitchen-8.jpg", "oak-marble-kitchen-3.jpg", "oak-marble-kitchen-4.jpg"],
     name: { en: "Wood kitchen with marble island", sq: "Kuzhinë druri me ishull mermeri", de: "Holzküche mit Marmorinsel", sv: "Träkök med marmorö", no: "Trekjøkken med marmorøy" },
     desc: {
       en: "Warm wood fronts, a marble island with seating and a tall unit with a rounded corner.",
@@ -29,7 +29,7 @@ window.PRODUCTS = [
   },
   {
     id: "walnut-white-kitchen", code: "DL-102", category: "kitchen",
-    photos: ["images/walnut-white-kitchen-1.jpg"],
+    photos: ["walnut-white-kitchen-1.jpg"],
     name: { en: "Wood and white kitchen", sq: "Kuzhinë druri dhe e bardhë", de: "Küche in Holz und Weiß", sv: "Kök i trä och vitt", no: "Kjøkken i tre og hvitt" },
     desc: {
       en: "An L-shaped kitchen with white fronts, a tall wooden unit and integrated lighting.",
@@ -41,7 +41,7 @@ window.PRODUCTS = [
   },
   {
     id: "classic-white-kitchen", code: "DL-103", category: "kitchen",
-    photos: ["images/classic-white-kitchen-1.jpg"],
+    photos: ["classic-white-kitchen-1.jpg"],
     name: { en: "Classic white kitchen", sq: "Kuzhinë klasike e bardhë", de: "Klassische weiße Küche", sv: "Klassiskt vitt kök", no: "Klassisk hvitt kjøkken" },
     desc: {
       en: "Framed white doors, a built-in oven and a long worktop with plenty of storage.",
@@ -53,7 +53,7 @@ window.PRODUCTS = [
   },
   {
     id: "glass-cabinet-kitchen", code: "DL-104", category: "kitchen",
-    photos: ["images/glass-cabinet-kitchen-2.jpg", "images/glass-cabinet-kitchen-3.jpg", "images/glass-cabinet-kitchen-1.jpg"],
+    photos: ["glass-cabinet-kitchen-2.jpg", "glass-cabinet-kitchen-3.jpg", "glass-cabinet-kitchen-1.jpg"],
     name: { en: "Kitchen with glass display cabinet", sq: "Kuzhinë me vitrinë xhami", de: "Küche mit Glasvitrine", sv: "Kök med glasvitrin", no: "Kjøkken med glassvitrine" },
     desc: {
       en: "Soft beige fronts with a lit glass cabinet at the end of the run.",
@@ -65,7 +65,7 @@ window.PRODUCTS = [
   },
   {
     id: "cream-wood-kitchen", code: "DL-105", category: "kitchen", design: true,
-    photos: ["images/cream-wood-kitchen-1.jpg", "images/cream-wood-kitchen-2.jpg"],
+    photos: ["cream-wood-kitchen-1.jpg", "cream-wood-kitchen-2.jpg"],
     name: { en: "Cream and wood kitchen", sq: "Kuzhinë krem dhe dru", de: "Küche in Creme und Holz", sv: "Kök i crème och trä", no: "Kjøkken i krem og tre" },
     desc: {
       en: "Design for an open kitchen with tall wood units, handleless cream fronts and a slim cooker hood.",
@@ -77,7 +77,7 @@ window.PRODUCTS = [
   },
   {
     id: "sage-tile-kitchen", code: "DL-106", category: "kitchen", isNew: true,
-    photos: ["images/sage-tile-kitchen-1.jpg"],
+    photos: ["sage-tile-kitchen-1.jpg"],
     name: { en: "Kitchen with green tiled wall", sq: "Kuzhinë me mur me pllaka jeshile", de: "Küche mit grüner Fliesenwand", sv: "Kök med grönt kaklad vägg", no: "Kjøkken med grønn flisvegg" },
     desc: {
       en: "Beige tall units, wooden wall cabinets and a green-grey tiled wall, with a dining table on a slatted wooden base.",
@@ -89,7 +89,7 @@ window.PRODUCTS = [
   },
   {
     id: "grey-island-kitchen", code: "DL-107", category: "kitchen", isNew: true,
-    photos: ["images/grey-island-kitchen-1.jpg"],
+    photos: ["grey-island-kitchen-1.jpg"],
     name: { en: "Grey kitchen with island", sq: "Kuzhinë gri me ishull", de: "Graue Küche mit Kochinsel", sv: "Grått kök med köksö", no: "Grått kjøkken med kjøkkenøy" },
     desc: {
       en: "Handleless grey units, a dark stone-look worktop and splashback, an island with a ribbed front and a tall glass cabinet.",
@@ -101,7 +101,7 @@ window.PRODUCTS = [
   },
   {
     id: "walnut-island-kitchen", code: "DL-108", category: "kitchen", isNew: true,
-    photos: ["images/walnut-island-kitchen-1.jpg"],
+    photos: ["walnut-island-kitchen-1.jpg"],
     name: { en: "Beige and walnut kitchen with breakfast bar", sq: "Kuzhinë bezhë dhe arre me banak", de: "Küche in Beige und Nussbaum mit Theke", sv: "Kök i beige och valnöt med bardisk", no: "Kjøkken i beige og valnøtt med bardisk" },
     desc: {
       en: "Beige handleless units, walnut wall cabinets with open shelves above, a dark worktop and an island with a walnut side and bar stools.",
@@ -113,7 +113,7 @@ window.PRODUCTS = [
   },
   {
     id: "dark-wood-kitchen-design", code: "DL-109", category: "kitchen", design: true,
-    photos: ["images/dark-wood-kitchen-design-1.jpg"],
+    photos: ["dark-wood-kitchen-design-1.jpg"],
     name: { en: "Dark wood kitchen with marble island", sq: "Kuzhinë druri të errët me ishull mermeri", de: "Küche in dunklem Holz mit Marmorinsel", sv: "Kök i mörkt trä med marmorö", no: "Kjøkken i mørkt tre med marmorøy" },
     desc: {
       en: "Design for a kitchen with tall dark wood units, lit open shelves and a black marble island with bar seating.",
@@ -127,7 +127,7 @@ window.PRODUCTS = [
   /* ---------- Living room & TV ---------- */
   {
     id: "long-fireplace-tv-unit", code: "DL-201", category: "living",
-    photos: ["images/long-fireplace-tv-unit-1.jpg"],
+    photos: ["long-fireplace-tv-unit-1.jpg"],
     name: { en: "Long TV unit with fireplace", sq: "Njësi e gjatë TV me oxhak", de: "Lange TV-Einheit mit Kamin", sv: "Lång TV-bänk med eldstad", no: "Lang TV-benk med peis" },
     desc: {
       en: "A wood-clad wall with a long dark unit, a built-in fireplace and open niches.",
@@ -139,7 +139,7 @@ window.PRODUCTS = [
   },
   {
     id: "fireplace-tv-wall", code: "DL-202", category: "living",
-    photos: ["images/fireplace-tv-wall-1.jpg"],
+    photos: ["fireplace-tv-wall-1.jpg"],
     name: { en: "TV wall with fireplace", sq: "Mur TV me oxhak", de: "TV-Wand mit Kamin", sv: "TV-vägg med eldstad", no: "TV-vegg med peis" },
     desc: {
       en: "A built-in fireplace under the TV, stone-look panels and a lit glass cabinet.",
@@ -151,7 +151,7 @@ window.PRODUCTS = [
   },
   {
     id: "walnut-tv-wall", code: "DL-203", category: "living",
-    photos: ["images/walnut-tv-wall-1.jpg"],
+    photos: ["walnut-tv-wall-1.jpg"],
     name: { en: "TV wall with open shelves", sq: "Mur TV me rafte të hapura", de: "TV-Wand mit offenen Regalen", sv: "TV-vägg med öppna hyllor", no: "TV-vegg med åpne hyller" },
     desc: {
       en: "A wood-panelled TV wall with open shelving that also divides the room.",
@@ -163,7 +163,7 @@ window.PRODUCTS = [
   },
   {
     id: "room-divider-tv-unit", code: "DL-204", category: "living",
-    photos: ["images/room-divider-tv-unit-1.jpg"],
+    photos: ["room-divider-tv-unit-1.jpg"],
     name: { en: "TV unit as room divider", sq: "Njësi TV si ndarëse e dhomës", de: "TV-Einheit als Raumteiler", sv: "TV-enhet som rumsavdelare", no: "TV-enhet som romdeler" },
     desc: {
       en: "A freestanding TV wall with shelves at the side that separates the living and dining areas.",
@@ -175,7 +175,7 @@ window.PRODUCTS = [
   },
   {
     id: "dark-tv-wall", code: "DL-205", category: "living",
-    photos: ["images/dark-tv-wall-1.jpg"],
+    photos: ["dark-tv-wall-1.jpg"],
     name: { en: "Dark TV wall", sq: "Mur TV i errët", de: "Dunkle TV-Wand", sv: "Mörk TV-vägg", no: "Mørk TV-vegg" },
     desc: {
       en: "A dark panelled wall with a floating unit and a hidden light strip.",
@@ -187,7 +187,7 @@ window.PRODUCTS = [
   },
   {
     id: "floating-tv-unit", code: "DL-206", category: "living",
-    photos: ["images/floating-tv-unit-1.jpg"],
+    photos: ["floating-tv-unit-1.jpg"],
     name: { en: "Floating TV unit", sq: "Njësi TV e varur", de: "Schwebendes TV-Board", sv: "Vägghängd TV-bänk", no: "Vegghengt TV-benk" },
     desc: {
       en: "A low wall-mounted unit with a wood panel and indirect lighting along the ceiling.",
@@ -199,7 +199,7 @@ window.PRODUCTS = [
   },
   {
     id: "walnut-wall-cabinet", code: "DL-207", category: "living",
-    photos: ["images/walnut-wall-cabinet-1.jpg"],
+    photos: ["walnut-wall-cabinet-1.jpg"],
     name: { en: "Wooden wall cabinet", sq: "Dollap muri prej druri", de: "Wandschrank aus Holz", sv: "Väggskåp i trä", no: "Veggskap i tre" },
     desc: {
       en: "A built-in cabinet with wooden doors in a white frame and glass-front drawers below.",
@@ -211,7 +211,7 @@ window.PRODUCTS = [
   },
   {
     id: "living-room-design", code: "DL-208", category: "living", design: true,
-    photos: ["images/living-room-design-1.jpg", "images/living-room-design-2.jpg", "images/living-room-design-3.jpg", "images/living-room-design-4.jpg", "images/living-room-design-5.jpg"],
+    photos: ["living-room-design-1.jpg", "living-room-design-2.jpg", "living-room-design-3.jpg", "living-room-design-4.jpg", "living-room-design-5.jpg"],
     name: { en: "Bright living room", sq: "Dhomë ndenjeje e ndritshme", de: "Helles Wohnzimmer", sv: "Ljust vardagsrum", no: "Lys stue" },
     desc: {
       en: "Design for a bright living room with a curved sofa, round tables and a low TV unit.",
@@ -223,7 +223,7 @@ window.PRODUCTS = [
   },
   {
     id: "shelving-tv-wall", code: "DL-209", category: "living", isNew: true,
-    photos: ["images/shelving-tv-wall-3.jpg", "images/shelving-tv-wall-1.jpg", "images/shelving-tv-wall-2.jpg"],
+    photos: ["shelving-tv-wall-3.jpg", "shelving-tv-wall-1.jpg", "shelving-tv-wall-2.jpg"],
     name: { en: "Shelving wall with TV space", sq: "Mur me rafte dhe vend për TV", de: "Regalwand mit TV-Nische", sv: "Hyllvägg med plats för TV", no: "Hyllevegg med plass til TV" },
     desc: {
       en: "A floor-to-ceiling wall of dark wood shelves with a space for the TV, a drop-down cabinet and a fluted side panel.",
@@ -235,7 +235,7 @@ window.PRODUCTS = [
   },
   {
     id: "oak-sideboard", code: "DL-210", category: "living", isNew: true,
-    photos: ["images/oak-sideboard-1.jpg", "images/oak-sideboard-2.jpg"],
+    photos: ["oak-sideboard-1.jpg", "oak-sideboard-2.jpg"],
     name: { en: "Rounded oak sideboard", sq: "Komodë lisi me skaje të rrumbullakëta", de: "Abgerundete Eichenkommode", sv: "Rundad byrå i ek", no: "Avrundet skjenk i eik" },
     desc: {
       en: "Six drawers with white knobs, rounded ends and round feet, in a light oak finish.",
@@ -249,7 +249,7 @@ window.PRODUCTS = [
   /* ---------- Dining ---------- */
   {
     id: "round-dining-area", code: "DL-301", category: "dining", design: true,
-    photos: ["images/round-dining-area-1.jpg", "images/round-dining-area-2.jpg", "images/round-dining-area-3.jpg", "images/round-dining-area-4.jpg"],
+    photos: ["round-dining-area-1.jpg", "round-dining-area-2.jpg", "round-dining-area-3.jpg", "round-dining-area-4.jpg"],
     name: { en: "Round dining area", sq: "Zonë ngrënieje me tavolinë të rrumbullakët", de: "Essbereich mit rundem Tisch", sv: "Matplats med runt bord", no: "Spiseplass med rundt bord" },
     desc: {
       en: "Design for a round table with upholstered chairs beside the kitchen, behind framed glass doors.",
@@ -261,7 +261,7 @@ window.PRODUCTS = [
   },
   {
     id: "wine-bar-cabinet", code: "DL-302", category: "dining", isNew: true,
-    photos: ["images/wine-bar-cabinet-1.jpg"],
+    photos: ["wine-bar-cabinet-1.jpg"],
     name: { en: "Bar cabinet with wine rack", sq: "Bufe bari me raft verërash", de: "Barschrank mit Weinregal", sv: "Barskåp med vinställ", no: "Barskap med vinstativ" },
     desc: {
       en: "A wood-clad unit with a glass cabinet, a wine fridge and a tall wine rack, under a slatted wooden ceiling above the dining table.",
@@ -275,7 +275,7 @@ window.PRODUCTS = [
   /* ---------- Bedrooms ---------- */
   {
     id: "green-velvet-slat-bed", code: "DL-401", category: "bedroom",
-    photos: ["images/green-velvet-slat-bed-1.jpg"],
+    photos: ["green-velvet-slat-bed-1.jpg"],
     name: { en: "Green velvet bed with slatted wall", sq: "Shtrat kadife jeshile me mur me lamela", de: "Grünes Samtbett mit Lamellenwand", sv: "Grön sammetssäng med ribbvägg", no: "Grønn fløyelsseng med spilevegg" },
     desc: {
       en: "A green velvet bed and matching bench against a wooden slatted wall.",
@@ -287,7 +287,7 @@ window.PRODUCTS = [
   },
   {
     id: "green-velvet-lit-bed", code: "DL-402", category: "bedroom",
-    photos: ["images/green-velvet-lit-bed-1.jpg"],
+    photos: ["green-velvet-lit-bed-1.jpg"],
     name: { en: "Green velvet bed with lighting", sq: "Shtrat kadife jeshile me ndriçim", de: "Grünes Samtbett mit Beleuchtung", sv: "Grön sammetssäng med belysning", no: "Grønn fløyelsseng med lys" },
     desc: {
       en: "A quilted green velvet bed, padded wall panels and LED light under the base.",
@@ -299,7 +299,7 @@ window.PRODUCTS = [
   },
   {
     id: "bedroom-white-wardrobe", code: "DL-403", category: "bedroom",
-    photos: ["images/bedroom-white-wardrobe-1.jpg"],
+    photos: ["bedroom-white-wardrobe-1.jpg"],
     name: { en: "Bedroom with white wardrobe", sq: "Dhomë gjumi me gardërobë të bardhë", de: "Schlafzimmer mit weißem Schrank", sv: "Sovrum med vit garderob", no: "Soverom med hvit garderobe" },
     desc: {
       en: "A white wardrobe wall with gold-tone trim, a lit panelled headboard and a bench.",
@@ -311,7 +311,7 @@ window.PRODUCTS = [
   },
   {
     id: "upholstered-storage-bed", code: "DL-404", category: "bedroom",
-    photos: ["images/upholstered-storage-bed-1.jpg"],
+    photos: ["upholstered-storage-bed-1.jpg"],
     name: { en: "Upholstered bed with storage", sq: "Shtrat i veshur me hapësirë ruajtjeje", de: "Polsterbett mit Stauraum", sv: "Klädd säng med förvaring", no: "Polstret seng med oppbevaring" },
     desc: {
       en: "A tall upholstered headboard, a bench at the foot and a lift-up base for storage.",
@@ -323,7 +323,7 @@ window.PRODUCTS = [
   },
   {
     id: "led-headboard-bed", code: "DL-405", category: "bedroom",
-    photos: ["images/led-headboard-bed-1.jpg"],
+    photos: ["led-headboard-bed-1.jpg"],
     name: { en: "Bed with soft lighting", sq: "Shtrat me ndriçim të butë", de: "Bett mit sanfter Beleuchtung", sv: "Säng med mjuk belysning", no: "Seng med mykt lys" },
     desc: {
       en: "An upholstered bed with indirect light around the headboard and ceiling.",
@@ -335,7 +335,7 @@ window.PRODUCTS = [
   },
   {
     id: "bed-with-wardrobe", code: "DL-406", category: "bedroom",
-    photos: ["images/bed-with-wardrobe-1.jpg"],
+    photos: ["bed-with-wardrobe-1.jpg"],
     name: { en: "Bedroom with built-in wardrobe", sq: "Dhomë gjumi me gardërobë të integruar", de: "Schlafzimmer mit Einbauschrank", sv: "Sovrum med inbyggd garderob", no: "Soverom med innebygd garderobe" },
     desc: {
       en: "A full-height wardrobe with a glass-front section next to an upholstered bed.",
@@ -347,7 +347,7 @@ window.PRODUCTS = [
   },
   {
     id: "bedroom-mirror-wardrobe", code: "DL-407", category: "bedroom",
-    photos: ["images/bedroom-mirror-wardrobe-1.jpg"],
+    photos: ["bedroom-mirror-wardrobe-1.jpg"],
     name: { en: "Bedroom with mirrored wardrobe", sq: "Dhomë gjumi me gardërobë me pasqyrë", de: "Schlafzimmer mit Spiegelschrank", sv: "Sovrum med spegelgarderob", no: "Soverom med speilgarderobe" },
     desc: {
       en: "Mirrored wardrobe doors, a dressing table and a round pendant light.",
@@ -359,7 +359,7 @@ window.PRODUCTS = [
   },
   {
     id: "bedroom-design", code: "DL-408", category: "bedroom", design: true,
-    photos: ["images/bedroom-design-1.jpg", "images/bedroom-design-2.jpg", "images/bedroom-design-3.jpg", "images/bedroom-design-4.jpg", "images/bedroom-design-5.jpg"],
+    photos: ["bedroom-design-1.jpg", "bedroom-design-2.jpg", "bedroom-design-3.jpg", "bedroom-design-4.jpg", "bedroom-design-5.jpg"],
     name: { en: "Calm beige bedroom", sq: "Dhomë gjumi e qetë në bezhë", de: "Ruhiges Schlafzimmer in Beige", sv: "Lugnt sovrum i beige", no: "Rolig soverom i beige" },
     desc: {
       en: "Design for a calm bedroom with a low upholstered bed, wall panelling and a dressing table.",
@@ -371,7 +371,7 @@ window.PRODUCTS = [
   },
   {
     id: "wood-panel-bedroom", code: "DL-409", category: "bedroom", isNew: true,
-    photos: ["images/wood-panel-bedroom-2.jpg", "images/wood-panel-bedroom-1.jpg"],
+    photos: ["wood-panel-bedroom-2.jpg", "wood-panel-bedroom-1.jpg"],
     name: { en: "Bedroom with wood-panelled wall", sq: "Dhomë gjumi me mur me panele druri", de: "Schlafzimmer mit Holzwand", sv: "Sovrum med träpanelad vägg", no: "Soverom med trepanelt vegg" },
     desc: {
       en: "A full wood-panelled wall and beams, a blue velvet bed and white floating nightstands with drawers.",
@@ -385,7 +385,7 @@ window.PRODUCTS = [
   /* ---------- Children's rooms ---------- */
   {
     id: "house-bed-kids-room", code: "DL-501", category: "kids",
-    photos: ["images/house-bed-kids-room-1.jpg", "images/house-bed-kids-room-2.jpg"],
+    photos: ["house-bed-kids-room-1.jpg", "house-bed-kids-room-2.jpg"],
     name: { en: "Children's room with house bed", sq: "Dhomë fëmijësh me shtrat-shtëpi", de: "Kinderzimmer mit Hausbett", sv: "Barnrum med husäng", no: "Barnerom med hus-seng" },
     desc: {
       en: "A house-shaped bed, colourful storage, arched shelves and a second upholstered bed.",
@@ -399,7 +399,7 @@ window.PRODUCTS = [
   /* ---------- Wardrobes & hallway ---------- */
   {
     id: "walk-in-wardrobe", code: "DL-601", category: "wardrobe", design: true,
-    photos: ["images/walk-in-wardrobe-1.jpg", "images/walk-in-wardrobe-2.jpg", "images/walk-in-wardrobe-3.jpg"],
+    photos: ["walk-in-wardrobe-1.jpg", "walk-in-wardrobe-2.jpg", "walk-in-wardrobe-3.jpg"],
     name: { en: "Walk-in wardrobe", sq: "Dhomë garderobe", de: "Begehbarer Kleiderschrank", sv: "Walk-in-closet", no: "Walk-in garderobe" },
     desc: {
       en: "Design for a dressing room with open wood shelving, hanging rails and a bench.",
@@ -411,7 +411,7 @@ window.PRODUCTS = [
   },
   {
     id: "hallway-cabinets", code: "DL-602", category: "wardrobe", design: true,
-    photos: ["images/hallway-cabinets-1.jpg", "images/hallway-cabinets-2.jpg", "images/hallway-cabinets-3.jpg"],
+    photos: ["hallway-cabinets-1.jpg", "hallway-cabinets-2.jpg", "hallway-cabinets-3.jpg"],
     name: { en: "Hallway cabinets", sq: "Dollapë korridori", de: "Flurschränke", sv: "Hallskåp", no: "Gangskap" },
     desc: {
       en: "Design for a hallway with full-height handleless cabinets, a marble shelf and light strips.",
@@ -423,7 +423,7 @@ window.PRODUCTS = [
   },
   {
     id: "arched-glass-wardrobe", code: "DL-603", category: "wardrobe", isNew: true,
-    photos: ["images/arched-glass-wardrobe-1.jpg"],
+    photos: ["arched-glass-wardrobe-1.jpg"],
     name: { en: "Wardrobe with arched glass doors", sq: "Gardërobë me dyer xhami me hark", de: "Schrank mit gewölbten Glastüren", sv: "Garderob med välvda glasdörrar", no: "Garderobe med buede glassdører" },
     desc: {
       en: "An oak wardrobe with arched glass doors and interior lighting, built around the bedroom door.",
@@ -435,7 +435,7 @@ window.PRODUCTS = [
   },
   {
     id: "attic-wardrobe", code: "DL-604", category: "wardrobe", isNew: true,
-    photos: ["images/attic-wardrobe-1.jpg"],
+    photos: ["attic-wardrobe-1.jpg"],
     name: { en: "Attic wardrobe with dressing table", sq: "Gardërobë në papafingo me tavolinë tualeti", de: "Dachschrägen-Schrank mit Schminktisch", sv: "Garderob under snedtak med sminkbord", no: "Garderobe under skråtak med sminkebord" },
     desc: {
       en: "An oak wardrobe fitted under the sloping ceiling, with lit open shelves and a floating dressing table with a round mirror.",
@@ -447,7 +447,7 @@ window.PRODUCTS = [
   },
   {
     id: "glass-door-attic-wardrobe", code: "DL-605", category: "wardrobe", isNew: true,
-    photos: ["images/glass-door-attic-wardrobe-1.jpg"],
+    photos: ["glass-door-attic-wardrobe-1.jpg"],
     name: { en: "Glass-door wardrobe with TV niche", sq: "Gardërobë me dyer xhami dhe vend për TV", de: "Glastürenschrank mit TV-Nische", sv: "Garderob med glasdörrar och TV-nisch", no: "Garderobe med glassdører og TV-nisje" },
     desc: {
       en: "A wood wardrobe with tinted glass doors, cut to fit the sloping ceiling, with an open niche for the TV.",
@@ -459,7 +459,7 @@ window.PRODUCTS = [
   },
   {
     id: "lit-hallway-cabinet", code: "DL-606", category: "wardrobe", isNew: true,
-    photos: ["images/lit-hallway-cabinet-1.jpg"],
+    photos: ["lit-hallway-cabinet-1.jpg"],
     name: { en: "Hallway cabinet with lit shelves", sq: "Dollap korridori me rafte të ndriçuara", de: "Flurschrank mit beleuchteten Regalen", sv: "Hallskåp med belysta hyllor", no: "Gangskap med opplyste hyller" },
     desc: {
       en: "Handleless hallway cabinets with a lit display section, a ribbed back panel and a tall framed mirror.",
@@ -471,7 +471,7 @@ window.PRODUCTS = [
   },
   {
     id: "white-hallway-wardrobes", code: "DL-607", category: "wardrobe", isNew: true,
-    photos: ["images/white-hallway-wardrobes-1.jpg"],
+    photos: ["white-hallway-wardrobes-1.jpg"],
     name: { en: "White hallway wardrobes", sq: "Gardëroba të bardha në korridor", de: "Weiße Flurschränke", sv: "Vita hallgarderober", no: "Hvite gangskap" },
     desc: {
       en: "Full-height white wardrobes with framed doors and black bar handles along the hallway.",
@@ -485,7 +485,7 @@ window.PRODUCTS = [
   /* ---------- Shops & offices ---------- */
   {
     id: "reception-desk", code: "DL-701", category: "commercial", isNew: true,
-    photos: ["images/reception-desk-1.jpg"],
+    photos: ["reception-desk-1.jpg"],
     name: { en: "Reception desk and display unit", sq: "Banak recepsioni dhe njësi ekspozimi", de: "Empfangstheke und Präsentationsregal", sv: "Reception och utställningshylla", no: "Resepsjonsdisk og utstillingsreol" },
     desc: {
       en: "A rounded wood and plaster reception desk under lit ceiling lines, with a freestanding display unit behind.",
@@ -497,7 +497,7 @@ window.PRODUCTS = [
   },
   {
     id: "velvet-lounge-seating", code: "DL-702", category: "commercial", isNew: true,
-    photos: ["images/velvet-lounge-seating-1.jpg"],
+    photos: ["velvet-lounge-seating-1.jpg"],
     name: { en: "Velvet lounge seating", sq: "Ndenjëse kadifeje për pritje", de: "Lounge-Sitzlandschaft aus Samt", sv: "Loungesoffa i sammet", no: "Loungesofa i fløyel" },
     desc: {
       en: "Modular velvet seating in blue and beige with a channel-stitched backrest, made for a large showroom.",

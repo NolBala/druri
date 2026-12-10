@@ -2,7 +2,7 @@
   "use strict";
   var LANGS = ["en", "sq", "de", "sv", "no"];
   var LOCALES = { en: "en-GB", sq: "sq-AL", de: "de-DE", sv: "sv-SE", no: "nb-NO" };
-  var HERO = "images/long-fireplace-tv-unit-1.jpg";
+  var HERO = "long-fireplace-tv-unit-1.jpg";
   var state = { lang: "en", cat: "all", q: "", sort: "featured" };
 
   var $ = function (s, r) { return (r || document).querySelector(s); };
